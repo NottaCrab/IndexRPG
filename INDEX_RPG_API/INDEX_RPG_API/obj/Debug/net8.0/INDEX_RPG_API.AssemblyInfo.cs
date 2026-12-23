@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("INDEX_RPG_API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f21661a22a5c174bcdf5a549804d178ee8b05c66")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6f737fb2ff2f6d868287d8a2ce58dc313c503688")]
 [assembly: System.Reflection.AssemblyProductAttribute("INDEX_RPG_API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("INDEX_RPG_API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
