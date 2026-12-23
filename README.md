@@ -4,6 +4,15 @@ A turn-based RPG made with Electron. It was one of my first projects, so I'm upl
 
 Three allies fight three enemies. Each character has health, mana and damage, and those stats are loaded from a SQL Server database through a small API.
 
+## Screenshots
+
+![Battle in the desert](docs/screenshots/battle-desert.png)
+
+<p>
+  <img src="docs/screenshots/battle-forest.png" alt="Battle in the forest" width="49%">
+  <img src="docs/screenshots/battle-coast.png" alt="Battle on the coast" width="49%">
+</p>
+
 ## Project structure
 
 | Folder | What it is |
@@ -82,6 +91,8 @@ If your API runs on another port or machine, change it there. `src/config.json` 
 - On the title screen, press **Enter** to start.
 - Pick one of your characters and one enemy, then use the buttons: **Atacar** (costs 15 mana), **Poción de maná** or **poción de vida**.
 - Each action ends your turn and the enemies play theirs right after.
+- Attacking costs 15 mana. The health potion restores 30% of your maximum health and the mana potion restores 40 mana.
+- The enemy AI keeps track of its mana, so draining it can make the enemies lose their turn.
 - Press **Esc** to close the game.
 
 ## API
